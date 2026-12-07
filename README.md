@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Luis Angel Rivera Ibañez
 
-<!--
-**Diacora/Diacora** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year Software Engineering student at TecMilenio Campus Reynosa, focused on AI, Python automation, and practical software for real operations.
 
-Here are some ideas to get you started:
+## What I build
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- AI agents and Discord bots with Python
+- Offline-first mobile apps with Expo, React Native, TypeScript, ML Kit, and Firebase
+- Automations that connect APIs, data, and everyday workflows
+
+## Featured project
+
+**[Escaner Meli](https://github.com/Diacora/Escaner-MELI)** — an offline-first Android scanner for a Mercado Libre delivery agency in Reynosa. It parses package labels with barcode and OCR, prevents duplicate scans, supports QR team sessions, and syncs through Firestore.
+
+## Currently learning
+
+- Machine learning and AI agents
+- Backend APIs and databases
+- Building software that works in low-connectivity environments
+
+[LinkedIn](https://www.linkedin.com/in/luis-angel-rivera-iba%C3%B1ez-7b602b222/)
