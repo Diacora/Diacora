@@ -10,7 +10,7 @@ First-year Software Engineering student at TecMilenio Campus Reynosa, focused on
 
 ## Featured project
 
-**[Escaner Meli](https://github.com/Diacora/Escaner-MELI)** — an offline-first Android scanner for a Mercado Libre delivery agency in Reynosa. It parses package labels with barcode and OCR, prevents duplicate scans, supports QR team sessions, and syncs through Firestore.
+**[Escaner Meli](https://github.com/Diacora/Escaner-MELI)**  an offline-first Android scanner for a Mercado Libre delivery agency in Reynosa. It parses package labels with barcode and OCR, prevents duplicate scans, supports QR team sessions, and syncs through Firestore.
 
 ## Currently learning
 
